@@ -1,0 +1,19 @@
+# окружение
+.venv/
+
+# кэши Python и инструментов
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# служебные файлы установки (pip install -e .)
+*.egg-info/
+
+# система macOS
+.DS_Store
+
+# секреты
+.env
+
+build/
+dist/
