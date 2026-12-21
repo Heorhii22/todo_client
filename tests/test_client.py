@@ -1,5 +1,3 @@
-import json
-
 import pytest
 import responses
 import requests
@@ -10,10 +8,6 @@ from todo_client.client import BASE_URL, create_todo, get_todo, list_todos
 from todo_client.errors import ApiError, NotFoundError
 from todo_client.models import Todo
 
-
-@pytest.fixture
-def todo_json() -> dict[str, Any]:
-    return {"userId": 1, "id": 1, "title": "test todo text", "completed": False}
 
 
 @responses.activate
